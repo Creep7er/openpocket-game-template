@@ -1,0 +1,17 @@
+{
+  "id": "org.example.pocketdodge",
+  "name": "Pocket Dodge",
+  "version": "0.1.0",
+  "type": "game",
+  "entry_scene": "main.tscn",
+  "sdk_version": "0.3.1",
+  "author": "Your Name",
+  "description": "Pocket Dodge OpenPocket cartridge.",
+  "category": "arcade",
+  "capabilities": [
+    "storage",
+    "audio",
+    "theme",
+    "system_menu"
+  ]
+}

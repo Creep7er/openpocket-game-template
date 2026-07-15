@@ -1,0 +1,23 @@
+config_version=5
+
+[application]
+config/name="OpenPocket Cartridge Template"
+run/main_scene="res://cartridge/main.tscn"
+
+[autoload]
+PocketInput="*res://tools/openpocket_sdk/runtime/pocket_input.gd"
+PocketStorage="*res://tools/openpocket_sdk/runtime/pocket_storage.gd"
+PocketAudio="*res://tools/openpocket_sdk/runtime/pocket_audio.gd"
+PocketTheme="*res://tools/openpocket_sdk/runtime/pocket_theme.gd"
+PocketSystem="*res://tools/openpocket_sdk/runtime/pocket_system.gd"
+
+[display]
+window/size/viewport_width=400
+window/size/viewport_height=320
+window/size/window_width_override=800
+window/size/window_height_override=640
+window/stretch/mode="canvas_items"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+textures/canvas_textures/default_texture_filter=0

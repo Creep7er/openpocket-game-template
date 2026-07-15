@@ -1,0 +1,12 @@
+#!/usr/bin/env python3
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools/openpocket_sdk"))
+import cartridge_builder
+
+output = cartridge_builder.build(ROOT / "cartridge", ROOT / "dist/cartridges")
+result = cartridge_builder.inspect(output)
+print(f"[OK] {result.manifest['id']} {result.manifest['version']}")
+print(output)
