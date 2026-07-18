@@ -31,6 +31,8 @@ func _process(delta: float) -> void:
 		obstacle.y += speed * delta
 		if obstacle.y > 330:
 			score += 1
+			CartridgeAchievements.emit_event("obstacle_dodged")
+			CartridgeAchievements.set_value("run_score", score)
 			_spawn_obstacle()
 		if Rect2(player - Vector2(10, 8), Vector2(20, 16)).has_point(obstacle): _game_over()
 	queue_redraw()

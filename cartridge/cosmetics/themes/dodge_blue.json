@@ -1,0 +1,14 @@
+{
+  "format_version": 1,
+  "id": "dodge_blue",
+  "name": "Dodge Blue",
+  "palette": {
+    "background": "#07131F",
+    "surface": "#12324A",
+    "primary": "#46BDE8",
+    "secondary": "#9BE8FF",
+    "text": "#E8FAFF",
+    "danger": "#EE6677"
+  },
+  "screen": {"background": "#07131F", "foreground": "#9BE8FF", "scanline_opacity": 0.05}
+}

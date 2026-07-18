@@ -10,6 +10,7 @@ PocketStorage="*res://tools/openpocket_sdk/runtime/pocket_storage.gd"
 PocketAudio="*res://tools/openpocket_sdk/runtime/pocket_audio.gd"
 PocketTheme="*res://tools/openpocket_sdk/runtime/pocket_theme.gd"
 PocketSystem="*res://tools/openpocket_sdk/runtime/pocket_system.gd"
+CartridgeAchievements="*res://tools/openpocket_sdk/runtime/cartridge_achievements.gd"
 
 [display]
 window/size/viewport_width=400

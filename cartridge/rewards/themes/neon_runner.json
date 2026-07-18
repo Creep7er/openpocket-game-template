@@ -1,0 +1,14 @@
+{
+  "format_version": 1,
+  "id": "neon_runner",
+  "name": "Neon Runner",
+  "palette": {
+    "background": "#080B12",
+    "surface": "#182131",
+    "primary": "#55F0D0",
+    "secondary": "#D7FF67",
+    "text": "#F4FFE8",
+    "danger": "#FF5D73"
+  },
+  "screen": {"background": "#080B12", "foreground": "#D7FF67", "scanline_opacity": 0.06}
+}

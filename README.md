@@ -1,6 +1,6 @@
 # OpenPocket Game Cartridge Template
 
-Standalone Godot template for humans and AI agents. The sample is **Pocket Dodge** and targets experimental OpenPocket SDK `0.3.1`.
+Standalone Godot template for humans and AI agents. The sample is **Pocket Dodge** and targets experimental OpenPocket SDK `0.4.0`, including scoped achievements and data-only cosmetics.
 
 ## Preview
 
