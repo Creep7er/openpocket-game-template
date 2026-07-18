@@ -1,6 +1,6 @@
-# OpenPocket Game Cartridge Template
+# PopugVPocket Game Cartridge Template
 
-Standalone Godot template for humans and AI agents. The sample is **Pocket Dodge** and targets experimental OpenPocket SDK `0.4.0`, including scoped achievements and data-only cosmetics.
+Standalone Godot template for humans and AI agents. The sample is **Pocket Dodge** and targets experimental PopugVPocket SDK `0.5.0`, including scoped achievements and data-only cosmetics.
 
 ## Preview
 
@@ -27,11 +27,11 @@ python tools/validate.py
 python tools/build.py
 ```
 
-The `.pctrg` is written to `dist/cartridges/`. Install it through OpenPocket's `Install Cartridge` picker with Developer Mode enabled.
+The `.pctrg` is written to `dist/cartridges/`. Install it through PopugVPocket's `Install Cartridge` picker with Developer Mode enabled.
 
 ## Manifest And Release
 
-Update version, author, description, capabilities, license, and changelog before every release. Publish source, `.pctrg`, and SHA-256. SDK code is pinned in `tools/openpocket_sdk`; replace that folder from a newer official template to update it.
+Update version, author, description, capabilities, license, and changelog before every release. Publish source, `.pctrg`, and SHA-256. SDK code is pinned in `tools/popugvpocket_sdk`; replace that folder from a newer official template to update it.
 
 ## Creating Your Cartridge Without AI
 
