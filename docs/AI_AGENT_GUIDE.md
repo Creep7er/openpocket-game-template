@@ -6,7 +6,7 @@ Prompt:
 
 ```text
 Read AGENTS.md and docs/AI_AGENT_GUIDE.md.
-Create an OpenPocket cartridge with:
+Create an PopugVPocket cartridge with:
 - cartridge type and gameplay concept;
 - 3-5 achievements using scoped CartridgeAchievements;
 - one bundled data-only cosmetic;

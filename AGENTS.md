@@ -1,6 +1,6 @@
 # AGENTS.md
 
-- Do not modify the OpenPocket runtime.
+- Do not modify the PopugVPocket runtime.
 - Use PocketInput, never direct Input in cartridge code.
 - Use package-scoped PocketStorage, never direct FileAccess.
 - Emit scoped progress through CartridgeAchievements; never write profile achievement files.

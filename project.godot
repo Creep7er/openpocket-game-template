@@ -1,16 +1,16 @@
 config_version=5
 
 [application]
-config/name="OpenPocket Cartridge Template"
+config/name="PopugVPocket Cartridge Template"
 run/main_scene="res://cartridge/main.tscn"
 
 [autoload]
-PocketInput="*res://tools/openpocket_sdk/runtime/pocket_input.gd"
-PocketStorage="*res://tools/openpocket_sdk/runtime/pocket_storage.gd"
-PocketAudio="*res://tools/openpocket_sdk/runtime/pocket_audio.gd"
-PocketTheme="*res://tools/openpocket_sdk/runtime/pocket_theme.gd"
-PocketSystem="*res://tools/openpocket_sdk/runtime/pocket_system.gd"
-CartridgeAchievements="*res://tools/openpocket_sdk/runtime/cartridge_achievements.gd"
+PocketInput="*res://tools/popugvpocket_sdk/runtime/pocket_input.gd"
+PocketStorage="*res://tools/popugvpocket_sdk/runtime/pocket_storage.gd"
+PocketAudio="*res://tools/popugvpocket_sdk/runtime/pocket_audio.gd"
+PocketTheme="*res://tools/popugvpocket_sdk/runtime/pocket_theme.gd"
+PocketSystem="*res://tools/popugvpocket_sdk/runtime/pocket_system.gd"
+CartridgeAchievements="*res://tools/popugvpocket_sdk/runtime/cartridge_achievements.gd"
 
 [display]
 window/size/viewport_width=400

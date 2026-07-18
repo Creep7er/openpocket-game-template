@@ -1,83 +1,87 @@
 {
-  "format_version": 1,
-  "id": "org.example.pocketdodge",
-  "name": "Pocket Dodge",
-  "version": "0.1.0",
-  "type": "game",
-  "entry_scene": "res://cartridges/org.example.pocketdodge/main.tscn",
-  "sdk_version": "0.4.0",
-  "runtime": {
-    "min_version": "0.4.0",
-    "max_version": null
-  },
-  "author": {
-    "name": "Your Name",
-    "url": ""
-  },
-  "description": "Pocket Dodge OpenPocket cartridge.",
-  "category": "arcade",
-  "icon": "icon.png",
-  "license": "MIT",
-  "capabilities": [
-    "storage",
-    "audio",
-    "theme",
-    "system_menu"
-  ],
-  "permissions": [],
-  "content": {
-    "file": "content.pck",
-    "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
-  },
-  "signature": null,
-  "store": {
-    "featured": false,
-    "tags": [
-      "template"
-    ]
-  },
-  "achievements": [
-    {
-      "id": "first_dodge",
-      "name": "First Dodge",
-      "description": "Dodge the first obstacle.",
-      "type": "event",
-      "event": "obstacle_dodged",
-      "target": 1,
-      "hidden": false,
-      "points": 5
-    },
-    {
-      "id": "dodge_ten",
-      "name": "On A Roll",
-      "description": "Dodge ten obstacles in one run.",
-      "type": "value",
-      "event": "run_score",
-      "target": 10,
-      "comparison": "gte",
-      "hidden": false,
-      "points": 15,
-      "rewards": ["neon_runner"]
-    }
-  ],
-  "cosmetics": {
-    "provided": [
-      {
-        "id": "dodge_blue",
-        "type": "theme",
-        "name": "Dodge Blue",
-        "definition": "cosmetics/themes/dodge_blue.json"
-      }
-    ],
-    "rewards": [
-      {
-        "id": "neon_runner",
-        "type": "theme",
-        "name": "Neon Runner",
-        "definition": "rewards/themes/neon_runner.json",
-        "unlock_condition": "achievement:dodge_ten",
-        "permanent": true
-      }
-    ]
-  }
+    "format_version":  2,
+    "id":  "org.example.pocketdodge",
+    "name":  "Pocket Dodge",
+    "version":  "0.1.0",
+    "type":  "game",
+    "entry_scene":  "res://cartridges/org.example.pocketdodge/main.tscn",
+    "sdk_version":  "0.5.0",
+    "runtime":  {
+                    "min_version":  "0.5.0",
+                    "max_version":  null
+                },
+    "author":  {
+                   "name":  "Your Name",
+                   "url":  ""
+               },
+    "description":  "Pocket Dodge PopugVPocket cartridge.",
+    "category":  "arcade",
+    "icon":  "icon.png",
+    "license":  "MIT",
+    "capabilities":  [
+                         "storage",
+                         "audio",
+                         "theme",
+                         "system_menu"
+                     ],
+    "permissions":  [
+
+                    ],
+    "content":  {
+                    "file":  "content.pck",
+                    "sha256":  "0000000000000000000000000000000000000000000000000000000000000000"
+                },
+    "signature":  null,
+    "store":  {
+                  "featured":  false,
+                  "tags":  [
+                               "template"
+                           ]
+              },
+    "achievements":  [
+                         {
+                             "id":  "first_dodge",
+                             "name":  "First Dodge",
+                             "description":  "Dodge the first obstacle.",
+                             "type":  "event",
+                             "event":  "obstacle_dodged",
+                             "target":  1,
+                             "hidden":  false,
+                             "points":  5
+                         },
+                         {
+                             "id":  "dodge_ten",
+                             "name":  "On A Roll",
+                             "description":  "Dodge ten obstacles in one run.",
+                             "type":  "value",
+                             "event":  "run_score",
+                             "target":  10,
+                             "comparison":  "gte",
+                             "hidden":  false,
+                             "points":  15,
+                             "rewards":  [
+                                             "neon_runner"
+                                         ]
+                         }
+                     ],
+    "cosmetics":  {
+                      "provided":  [
+                                       {
+                                           "id":  "dodge_blue",
+                                           "type":  "theme",
+                                           "name":  "Dodge Blue",
+                                           "definition":  "cosmetics/themes/dodge_blue.json"
+                                       }
+                                   ],
+                      "rewards":  [
+                                      {
+                                          "id":  "neon_runner",
+                                          "type":  "theme",
+                                          "name":  "Neon Runner",
+                                          "definition":  "rewards/themes/neon_runner.json",
+                                          "unlock_condition":  "achievement:dodge_ten",
+                                          "permanent":  true
+                                      }
+                                  ]
+                  }
 }

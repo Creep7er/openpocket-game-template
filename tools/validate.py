@@ -11,7 +11,7 @@ assert package["version"] == cartridge["version"]
 assert package["type"] in {"app", "game"}
 assert (ROOT / "cartridge" / package["entry_scene"]).exists()
 assert cartridge["entry_scene"].startswith(f"res://cartridges/{package['id']}/")
-assert cartridge["sdk_version"] == "0.4.0"
+assert cartridge["sdk_version"] == "0.5.0"
 achievement_ids = {item["id"] for item in cartridge.get("achievements", [])}
 assert len(achievement_ids) == len(cartridge.get("achievements", []))
 for achievement in cartridge.get("achievements", []):
@@ -25,4 +25,4 @@ for script in (ROOT / "cartridge").glob("**/*.gd"):
     assert "FileAccess" not in text, f"direct FileAccess in {script}"
 assert "PixelFont" in (ROOT / "cartridge/main.gd").read_text(encoding="utf-8")
 assert "CartridgeAchievements" in (ROOT / "cartridge/main.gd").read_text(encoding="utf-8")
-print("OpenPocket template validation passed.")
+print("PopugVPocket template validation passed.")

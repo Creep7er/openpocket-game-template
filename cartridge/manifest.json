@@ -4,9 +4,9 @@
   "version": "0.1.0",
   "type": "game",
   "entry_scene": "main.tscn",
-  "sdk_version": "0.4.0",
+  "sdk_version": "0.5.0",
   "author": "Your Name",
-  "description": "Pocket Dodge OpenPocket cartridge.",
+  "description": "Pocket Dodge PopugVPocket cartridge.",
   "category": "arcade",
   "capabilities": [
     "storage",

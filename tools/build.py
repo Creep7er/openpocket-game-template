@@ -3,7 +3,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "tools/openpocket_sdk"))
+sys.path.insert(0, str(ROOT / "tools/popugvpocket_sdk"))
 import cartridge_builder
 
 output = cartridge_builder.build(ROOT / "cartridge", ROOT / "dist/cartridges")
