@@ -1,6 +1,6 @@
 # PopugVPocket Game Cartridge Template
 
-Standalone Godot template for humans and AI agents. The sample is **Pocket Dodge** and targets experimental PopugVPocket SDK `0.5.0`, including scoped achievements and data-only cosmetics.
+Standalone Godot template for humans and AI agents. The sample is **Pocket Dodge** and targets experimental PopugVPocket SDK `0.5.1`, including scoped achievements and data-only cosmetics.
 
 ## Preview
 
@@ -25,13 +25,14 @@ Open `project.godot` and run. Arrow keys/WASD are D-pad; Z=A, X=B, A=X, S=Y, Ent
 ```powershell
 python tools/validate.py
 python tools/build.py
+python tools/build.py catalog-entry
 ```
 
-The `.pctrg` is written to `dist/cartridges/`. Install it through PopugVPocket's `Install Cartridge` picker with Developer Mode enabled.
+The `.pctrg` is written to `dist/cartridges/`; the second command writes `dist/catalog-entry.json` and a SHA-256 sidecar. Install it through PopugVPocket's `Install Cartridge` picker with Developer Mode enabled.
 
 ## Manifest And Release
 
-Update version, author, description, capabilities, license, and changelog before every release. Publish source, `.pctrg`, and SHA-256. SDK code is pinned in `tools/popugvpocket_sdk`; replace that folder from a newer official template to update it.
+Update version, author, description, capabilities, license, `catalog-metadata.json`, and changelog before every release. Tag `v<manifest version>` to run `release-cartridge.yml`; it attaches the `.pctrg`, SHA-256, and catalog entry draft. Submit that draft through a catalog pull request; the workflow never publishes directly to catalog main.
 
 ## Creating Your Cartridge Without AI
 
