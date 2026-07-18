@@ -11,7 +11,7 @@ assert package["version"] == cartridge["version"]
 assert package["type"] in {"app", "game"}
 assert (ROOT / "cartridge" / package["entry_scene"]).exists()
 assert cartridge["entry_scene"].startswith(f"res://cartridges/{package['id']}/")
-assert cartridge["sdk_version"] == "0.5.0"
+assert cartridge["sdk_version"] == "0.5.1"
 achievement_ids = {item["id"] for item in cartridge.get("achievements", [])}
 assert len(achievement_ids) == len(cartridge.get("achievements", []))
 for achievement in cartridge.get("achievements", []):
